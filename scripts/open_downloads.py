@@ -21,7 +21,8 @@ def open_downloads():
 		"Starship": "https://github.com/starship/starship",
 		"pandoc": "https://github.com/jgm/pandoc/releases",
 		"Windows App": "https://apps.apple.com/kz/app/windows-app/id1295203466?mt=12",
-		"glab": "https://gitlab.com/gitlab-org/cli/-/releases"
+		"glab": "https://gitlab.com/gitlab-org/cli/-/releases",
+		"Xcode": "https://apps.apple.com/kz/app/xcode/id497799835?mt=12"
 	}
 
 	for name, url in sites.items():

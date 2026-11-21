@@ -1,10 +1,10 @@
 **/*
 
-!.vscode/*
-!scripts/*
-!fonts/*
+!/scripts/
+!/.vscode/
+!/fonts/
 
 !starship.toml
 !.gitignore_global
 !.zshrc
-!*.md
+!/*.md
