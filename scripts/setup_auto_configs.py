@@ -1,6 +1,7 @@
 from pathlib import Path
 import argparse
 import shutil
+import subprocess
 
 def setup_auto_configs():
     """
@@ -70,6 +71,22 @@ def setup_auto_configs():
 
     for source in source_dir.iterdir():
         setup_path(source)
+
+	# Установка git хуков
+    hooks_dir = Path.home() / ".git-hooks"
+    hook = hooks_dir / "post-commit"
+
+    hook.chmod(0o755)
+
+    subprocess.run(
+        ["git", "config", "--global", "core.hooksPath", str(hooks_dir)],
+        check=True,
+    )
+
+    subprocess.run(
+        ["git", "config", "--global", "push.autoSetupRemote", "true"],
+        check=True,
+    )
 
 
 if __name__ == "__main__":

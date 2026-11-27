@@ -1,0 +1,5 @@
+#!/bin/sh
+
+[ -n "$(git remote)" ] || exit 0
+
+git push
