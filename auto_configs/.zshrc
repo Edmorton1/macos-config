@@ -54,3 +54,22 @@ export NVM_DIR="$HOME/.nvm"
 checkplaywright() { curl -s http://localhost:9222/json/version | jq .; }
 
 killplaywright() { sudo fuser -k 9222/tcp; }
+
+findInServices() {
+  if (( $# != 1 )); then
+    echo 'Usage: findInServices "search text"' >&2
+    return 2
+  fi
+
+  grep -rnF \
+  --exclude-dir=node_modules \
+  --exclude-dir=build \
+  --exclude-dir=dist \
+  --exclude-dir=coverage \
+  --exclude-dir=.git \
+  --exclude='yarn.lock' \
+  --exclude='pnpm-lock.yaml' \
+  --exclude='*.min.js' \
+  --exclude='*.map' \
+  -- "$1" .
+}
