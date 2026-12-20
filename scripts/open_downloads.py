@@ -2,31 +2,31 @@ import subprocess
 
 def open_downloads():
 	"""
-	Открывает оффициальные сайты с приложениями
+	Открывает официальные сайты с приложениями
 	"""
 
 	sites = {
-		"Firefox": "https://www.firefox.com/en-US/thanks/",
-		"Visual Studio Code": "https://code.visualstudio.com/thank-you?dv=darwinarm64&build=stable",
-		"Insomnia": "https://insomnia.rest/download/",
-		"DBeaver": "https://dbeaver.io/download/",
-		"Docker": "https://docs.docker.com/desktop/setup/install/mac-install/",
-		"Better Display": "https://betterdisplay.pro/",
-		"Linear Mouse": "https://github.com/linearmouse/linearmouse",
-		"Garage Band": "https://apps.apple.com/ge/app/garageband/id682658836?mt=12",
-		"Red Shield VPN": "https://redshieldvpn.com/ru/help/apps/macos/install?dl=mac",
-		"Telegram": "https://desktop.telegram.org/",
-		"NVM": "https://github.com/nvm-sh/nvm",
-		"Rectangle": "https://github.com/rxhanson/Rectangle/releases",
-		"Starship": "https://github.com/starship/starship",
-		"pandoc": "https://github.com/jgm/pandoc/releases",
-		"Windows App": "https://apps.apple.com/kz/app/windows-app/id1295203466?mt=12",
-		"glab": "https://gitlab.com/gitlab-org/cli/-/releases",
-		"Xcode": "https://apps.apple.com/kz/app/xcode/id497799835?mt=12",
-		"Keynote: Design Presentations": "https://apps.apple.com/kz/app/keynote-design-presentations/id361285480",
-		"Numbers: Make Spreadsheets": "https://apps.apple.com/kz/app/numbers-make-spreadsheets/id361304891",
-		"Pages: Create Documents": "https://apps.apple.com/kz/app/pages-create-documents/id361309726",
-		"Zed": "https://zed.dev/download"
+		"Firefox": "https://www.firefox.com/en-US/thanks/", # Browser
+		# "Visual Studio Code": "https://code.visualstudio.com/thank-you?dv=darwinarm64&build=stable", # IDE. Use Zed instead
+		"Insomnia": "https://insomnia.rest/download/", # For HTTP requests
+		"DBeaver": "https://dbeaver.io/download/", # DB Client
+		# "Docker": "https://docs.docker.com/desktop/setup/install/mac-install/", # For development
+		"Better Display": "https://betterdisplay.pro/", # Improve external monitors
+		"Linear Mouse": "https://github.com/linearmouse/linearmouse", # Improve external mouse
+		"Garage Band": "https://apps.apple.com/ge/app/garageband/id682658836?mt=12", # Music
+		"Red Shield VPN": "https://redshieldvpn.com/ru/help/apps/macos/install?dl=mac", # VPN
+		"Telegram": "https://desktop.telegram.org/", # Messenger
+		"NVM": "https://github.com/nvm-sh/nvm", # Node version manager
+		# "Rectangle": "https://github.com/rxhanson/Rectangle/releases", # Improve window manager
+		"Starship": "https://github.com/starship/starship", # Improve terminal command line
+		"pandoc": "https://github.com/jgm/pandoc/releases", # .md to .docx converter
+		"Windows App": "https://apps.apple.com/kz/app/windows-app/id1295203466?mt=12", # Remote connection to Windows PC
+		"glab": "https://gitlab.com/gitlab-org/cli/-/releases", # GitLab CLI
+		"Xcode": "https://apps.apple.com/kz/app/xcode/id497799835?mt=12", # IDE For Apple development
+		"Keynote: Design Presentations": "https://apps.apple.com/kz/app/keynote-design-presentations/id361285480", # .pdf .pptx .ppt
+		"Numbers: Make Spreadsheets": "https://apps.apple.com/kz/app/numbers-make-spreadsheets/id361304891", # .xlsx .xls .csv
+		"Pages: Create Documents": "https://apps.apple.com/kz/app/pages-create-documents/id361309726", # .docx .doc
+		"Zed": "https://zed.dev/download" # Main IDE
 	}
 
 	for name, url in sites.items():

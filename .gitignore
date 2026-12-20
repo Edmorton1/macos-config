@@ -11,8 +11,6 @@
 !/manual_configs/fonts/**
 
 !/auto_configs/
-!/auto_configs/.git-hooks/
-!/auto_configs/.git-hooks/**
 
 !starship.toml
 !.gitignore_global
