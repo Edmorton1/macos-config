@@ -22,7 +22,11 @@ def open_downloads():
 		"pandoc": "https://github.com/jgm/pandoc/releases",
 		"Windows App": "https://apps.apple.com/kz/app/windows-app/id1295203466?mt=12",
 		"glab": "https://gitlab.com/gitlab-org/cli/-/releases",
-		"Xcode": "https://apps.apple.com/kz/app/xcode/id497799835?mt=12"
+		"Xcode": "https://apps.apple.com/kz/app/xcode/id497799835?mt=12",
+		"Keynote: Design Presentations": "https://apps.apple.com/kz/app/keynote-design-presentations/id361285480",
+		"Numbers: Make Spreadsheets": "https://apps.apple.com/kz/app/numbers-make-spreadsheets/id361304891",
+		"Pages: Create Documents": "https://apps.apple.com/kz/app/pages-create-documents/id361309726",
+		"Zed": "https://zed.dev/download"
 	}
 
 	for name, url in sites.items():
