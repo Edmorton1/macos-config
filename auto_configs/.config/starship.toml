@@ -24,10 +24,12 @@ deleted    = "[✘$count ](bold red)"
 conflicted = "[⚡$count ](bold red)"
 
 [nodejs]
-format = "[$version](green) "
+symbol = " "
+format = "[$symbol$version](green) "
 
 [python]
-format = "[$version](green) "
+symbol = " "
+format = "[$symbol$version](green) "
 
 [character]
 success_symbol = "[❯](green)"
